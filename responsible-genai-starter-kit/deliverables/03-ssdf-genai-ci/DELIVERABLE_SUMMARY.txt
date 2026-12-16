@@ -312,6 +312,6 @@ SSDF Coverage: 20+ practices across all 4 areas
 Compliance: SLSA L3, ISO/IEC 5962:2021, OpenSSF best practices
 
 All files created successfully in:
-  /Users/jasonlovell/AI/RAISK/responsible-genai-starter-kit/deliverables/03-ssdf-genai-ci/
+  responsible-genai-starter-kit/deliverables/03-ssdf-genai-ci/
 
 ================================================================================
